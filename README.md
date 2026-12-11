@@ -1,0 +1,2 @@
+# sinfdoshlarim-uchunj
+bayramingiz bilan
